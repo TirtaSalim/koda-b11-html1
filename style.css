@@ -1,0 +1,35 @@
+img {
+    width: 200;
+    height: 200;
+    align-items: center;
+}
+
+.h1{
+    text-align: center;
+}
+
+.h2{
+    text-align: center;
+}
+
+.h3 {
+    text-align: center;
+}
+
+body{
+    background-color: white;
+}
+
+.p1{
+text-align: justify;
+
+}
+
+.p2{
+    text-align: justify;
+    background-color: red;
+}
+
+.p3 {
+    text-align: center;
+}

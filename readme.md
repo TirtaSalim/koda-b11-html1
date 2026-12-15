@@ -1,3 +1,3 @@
-## membuat pages dengan menggunakan css inline  tanpa obsolute tag dan atributte
+## styling page menggunakan css external
 
 ![hewan berdarah dingin](image.png)
